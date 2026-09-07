@@ -28,7 +28,7 @@
   </a>
 </p>
 
-**Marketing & Analytics**
+**Marketing**
 
 <p align="left">
   <a href="https://analytics.google.com" target="_blank" rel="noreferrer">
