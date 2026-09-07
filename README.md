@@ -1,17 +1,17 @@
 <h1>Sanjay Kaushik 👋</h1>
-<p><strong>CRM Executive · Frost & Sullivan</strong></p>
-<p>Driving growth through CRM, marketing automation, and data — building toward becoming a <strong>Data-Driven Growth & CRM Strategist</strong>.</p>
+<p><strong>CRM Executive · Analytics & Automation</strong></p>
+<p>Building with <strong>CRM, data, analytics, automation, and business intelligence</strong> to solve real-world problems and turn data into decisions.</p>
 
----
 
 ### About me
 
-| | |
-|---|---|
-| 🏢 **Currently** | CRM Executive at Frost & Sullivan — campaign tracking, email marketing & automation |
-| 📈 **Performance marketing** | Meta Ads, Google Ads, and analytics-driven campaign execution |
-| 🧠 **JS tracking** | Analytics events, tagging, and custom tracking implementations |
-| 📊 **Data tools** | Excel, SQL, and Power BI for business insights and reporting |
+|                             |                                                                                          |
+| --------------------------- | ---------------------------------------------------------------------------------------- |
+| 🏢 **Currently**            | CRM Executive at Frost & Sullivan — CRM data, campaign operations & marketing automation |
+| 📣 **Marketing & Growth**   | Meta Ads, Google Ads, campaign analytics & performance tracking                          |
+| 🧩 **Tracking & Analytics** | GA4, Google Tag Manager, JavaScript events & custom tracking                             |
+| 📊 **Data & BI**            | Excel, SQL, Power BI & data analysis for business insights                               |
+
 
 ---
 
@@ -83,32 +83,47 @@
 </p>
 
 ---
-## 📌 Impact & Contributions
+## 📌 What I Work On
 
-- Improved campaign tracking accuracy through structured analytics implementation  
-- Built dashboards to support weekly business reporting and decision-making  
-- Analyzed CRM lead data to evaluate funnel performance and conversion trends  
-- Supported marketing optimization using data-driven insights  
+* 📊 Building dashboards and reporting solutions for business performance analysis
+* 🎯 Working with CRM data to understand leads, campaigns, and funnel performance
+* ⚙️ Supporting marketing automation, campaign tracking, and analytics workflows
+* 🔍 Using data to identify trends, improve reporting, and support business decisions
+* 🔗 Connecting data from different sources to create structured and actionable insights
+
+
+---
+
+## 📊 Analytics & Dashboard
+
+* 📈 Interactive dashboards with filters, drill-downs, and KPI tracking
+* 🔎 Trend analysis across weekly, monthly, and campaign-level data
+* 🎯 Performance analysis across leads, channels, and conversion metrics
+* 🔄 Data transformation, modelling, and reporting workflows
+* ☁️ Working with cloud-based data sources, APIs, and live data connections
 
 ---
 
-## 📊 Dashboard Capabilities
+## ⚙️ Work & Technology
 
-- Interactive filters and drill-down analysis  
-- KPI tracking (Revenue, Leads, Conversion Rate)  
-- Campaign and channel performance comparison  
-- Weekly and monthly trend analysis
-- Live data connection (DirectQuery, API integration, cloud data sources)
+* 🔗 CRM platforms for lead, contact, and campaign management
+* 📣 Marketing platforms for campaign execution and performance tracking
+* 🗃️ Working with structured and unstructured business data
+* 📊 Data analysis, reporting, and dashboard development
+* 🤝 Translating business requirements into data-driven reporting solutions
 ---
 
-## ⚙️ Work Environment
+## 🧮 Problem Solving
 
-- CRM systems for lead and campaign management  
-- Marketing platforms for ad performance tracking  
-- Structured and unstructured data sources  
-- Collaboration with stakeholders for reporting needs  
+I use **Project Euler** to regularly practice mathematical problem-solving, algorithmic thinking, and computational techniques.
 
----
+* 🔢 Mathematical and computational problem solving
+* 🧠 Algorithmic thinking and optimization
+* 🐍 Python-based solutions
+* 📚 Continuous practice through progressively challenging problems
+
+[![Project Euler](https://img.shields.io/badge/Project%20Euler-Problem%20Solving-000000?style=flat-square\&logo=projecteuler\&logoColor=white)](https://projecteuler.net/)
+
 
 ### Reach me
 
