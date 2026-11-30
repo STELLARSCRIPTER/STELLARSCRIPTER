@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=180&section=header&text=Sanjay%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=MATHEMATICS%20%7C%20QUANTITATIVE%20FINANCE%20%7C%20RISK%20ANALYTICS&descAlignY=60&descSize=13" width="100%" />
 
@@ -63,6 +64,20 @@ The project covers five ETFs: SPY, QQQ, IWM, TLT, and GLD.
 
 [View the MARKETLAB repository →](https://github.com/STELLARSCRIPTER/MARKETLAB)
 
+#### Research Visuals
+
+**Maximum Drawdown**
+
+![Maximum Drawdown](https://raw.githubusercontent.com/STELLARSCRIPTER/MARKETLAB/main/assets/01_maximum_drawdown.png)
+
+**Drawdown Duration**
+
+![Drawdown Duration](https://raw.githubusercontent.com/STELLARSCRIPTER/MARKETLAB/main/assets/02_underwater_duration.png)
+
+**SPY–TLT Correlation Shift**
+
+![SPY-TLT Correlation Shift](https://raw.githubusercontent.com/STELLARSCRIPTER/MARKETLAB/main/assets/03_spy_tlt_correlation_shift.png)
+
 ---
 
 ### LendingClub - Credit Risk Analytics
@@ -121,14 +136,6 @@ It combines data engineering, entity resolution, predictive modelling, and portf
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=STELLARSCRIPTER&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=58A6FF" width="75%" />
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://contribkit.app/user/STELLARSCRIPTER.svg" width="100%" alt="GitHub contribution calendar" />
 
 </div>
 
