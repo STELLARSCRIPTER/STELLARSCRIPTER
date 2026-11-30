@@ -1,138 +1,165 @@
-# Hi I'm Sanjay 👋
+ <div align="center">
 
-### M.Sc. Mathematics | Quantitative Finance | Financial Risk Analytics
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=180&section=header&text=Sanjay%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=MATHEMATICS%20%7C%20QUANTITATIVE%20FINANCE%20%7C%20RISK%20ANALYTICS&descAlignY=60&descSize=13" width="100%" />
 
-I am a Mathematics postgraduate interested in applying statistical methods, computational techniques, and analytical modelling to financial markets, investment research, and risk management.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-161B22?style=for-the-badge&logo=google-chrome&logoColor=58A6FF)](https://iamsanjay.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-STELLARSCRIPTER-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/STELLARSCRIPTER)
+[![Email](https://img.shields.io/badge/Email-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:sanjaykaushik535@gmail.com)
 
-My work combines mathematical foundations with practical experience in data engineering, predictive modelling, financial analytics, and business intelligence.
-
-Currently working as a CRM Executive at Frost & Sullivan, where I work with enterprise CRM data, analytics, reporting, and automation.
-
----
-
-## 🎯 Areas of Interest
-
-- Quantitative Finance & Financial Modelling
-- Financial Markets & Quantitative Research
-- Credit Risk & Portfolio Risk Analytics
-- Statistical Analysis & Time-Series Modelling
-- Investment & Portfolio Analytics
-- Machine Learning for Financial Applications
-- Mathematical and Computational Problem Solving
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
 
-**Programming Languages**
+I have a postgraduate degree in Mathematics and enjoy working on problems that involve statistics, programming, and financial data.
 
-Python · SQL · C++
+Over the past few projects, I've been exploring financial time-series, credit risk, volatility modelling, and portfolio analytics. I like understanding the methods behind a model, testing them with data, and examining where they work and where they fall short.
 
-**Data Engineering & Analytics**
+I currently work as a CRM Executive at Frost & Sullivan. My role involves working with enterprise data, SQL, Power BI, reporting, and automation. Outside work, I use independent projects to develop my quantitative and financial analytics skills.
 
-PySpark · Microsoft Fabric · Power BI · Pandas · Power Query
+I'm particularly interested in:
 
-**Quantitative & Statistical Methods**
-
-Statistical Modelling · Time-Series Analysis · Survival Analysis · Monte Carlo Simulation · Volatility Modelling · Machine Learning
-
-**Tools & Platforms**
-
-Git · GitHub · Jupyter Notebook · VS Code · PostgreSQL
+- Quantitative finance and financial markets
+- Credit risk and portfolio risk
+- Investment and portfolio analytics
+- Statistical modelling and time-series analysis
+- Machine learning in financial applications
 
 ---
 
-## 🚀 Selected Quantitative & Financial Projects
+## Tools & Technologies
 
-### 1. MARKETLAB — Financial Time-Series Research
+| Area | Technologies |
+|:---|:---|
+| Programming | Python, SQL, C++ |
+| Data Engineering | PySpark, Microsoft Fabric, PostgreSQL |
+| Analytics | Power BI, Pandas, NumPy, Power Query |
+| Quantitative Methods | GARCH, EWMA, Statistical Testing, Survival Analysis, Monte Carlo Simulation |
+| Development Tools | Git, GitHub, Jupyter Notebook, VS Code |
 
-A quantitative research project focused on analysing financial market behaviour, return distributions, and volatility dynamics across major ETFs.
+<div align="center">
 
-- Analysed SPY, QQQ, IWM, TLT, and GLD.
-- Applied Jarque–Bera tests to examine return distributions.
-- Used Ljung–Box and ARCH LM tests to investigate serial correlation and volatility clustering.
-- Implemented EWMA and GARCH volatility modelling.
-- Conducted out-of-sample evaluation of volatility models.
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,vscode&theme=dark" />
 
-**Technologies:** Python · Pandas · NumPy · Statistical Testing · Time-Series Modelling · GARCH
-
-[Explore Repository](https://github.com/STELLARSCRIPTER/MARKETLAB)
+</div>
 
 ---
 
-### 2. LendingClub — Credit Risk Analytics
+## Projects
 
-A credit risk analytics project built using approximately 2.2 million LendingClub loan records.
+### MARKETLAB - Financial Time-Series Research
 
-- Developed data processing workflows using Python, PySpark, SQL, and Microsoft Fabric.
-- Built predictive models to assess loan default risk.
-- Evaluated classification performance using ROC-AUC and confusion matrix analysis.
+I've been using MARKETLAB to study how different financial assets behave over time, particularly their return distributions and volatility.
+
+The project covers five ETFs: SPY, QQQ, IWM, TLT, and GLD.
+
+- Tested return distributions using the Jarque–Bera test.
+- Used Ljung–Box and ARCH LM tests to investigate dependence and volatility clustering.
+- Implemented EWMA and GARCH volatility models.
+- Compared model performance through out-of-sample evaluation.
+
+**Tools:** Python, Pandas, NumPy, statistical testing, GARCH.
+
+[View the MARKETLAB repository →](https://github.com/STELLARSCRIPTER/MARKETLAB)
+
+---
+
+### LendingClub - Credit Risk Analytics
+
+This project uses approximately **2.2 million LendingClub loan records** to explore credit risk and loan default prediction.
+
+- Built data-processing workflows using Python, PySpark, SQL, and Microsoft Fabric.
+- Developed predictive models for assessing loan default risk.
+- Evaluated performance using ROC-AUC and confusion matrix analysis.
 - Achieved a ROC-AUC score of **0.7031**.
 
-**Technologies:** Python · PySpark · SQL · Microsoft Fabric · Power BI
+**Tools:** Python, PySpark, SQL, Microsoft Fabric, Power BI.
 
-[Explore Repository](https://github.com/STELLARSCRIPTER/fabric-credit-risk-lending-club)
-
----
-
-### 3. NEXUS — Institutional & Portfolio Analytics
-
-An institutional analytics platform built around 1.5 million synthetic financial and private-equity records.
-
-- Designed a Bronze–Silver–Gold data architecture.
-- Implemented entity resolution and duplicate detection, identifying approximately 2,300 duplicate records.
-- Developed predictive modelling for 90-day inactivity.
-- Applied survival analysis and network analytics.
-- Implemented Monte Carlo Value-at-Risk simulations using 10,000 iterations.
-
-**Technologies:** Python · SQL · PySpark · XGBoost · NetworkX · Streamlit
-
-[Explore Repository](https://github.com/STELLARSCRIPTER/nexus)
+[View the LendingClub repository →](https://github.com/STELLARSCRIPTER/fabric-credit-risk-lending-club)
 
 ---
 
-## 🎓 Education
+### NEXUS - Institutional & Portfolio Analytics
+
+NEXUS is an analytics project built around 1.5 million synthetic institutional and private-equity records.
+
+It combines data engineering, entity resolution, predictive modelling, and portfolio risk analysis.
+
+- Built a Bronze–Silver–Gold data architecture.
+- Identified approximately 2,300 duplicate records using entity resolution.
+- Developed an XGBoost model to predict 90-day inactivity.
+- Used survival analysis and network analytics.
+- Ran Monte Carlo Value-at-Risk simulations with 10,000 iterations.
+
+**Tools:** Python, SQL, PySpark, XGBoost, NetworkX, Streamlit.
+
+[View the NEXUS repository →](https://github.com/STELLARSCRIPTER/nexus)
+
+---
+
+## A Few Project Numbers
+
+<div align="center">
+
+| **2.2M+** | **10,000** | **5** |
+|:---:|:---:|:---:|
+| Loan records | VaR simulations | ETFs studied |
+
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=STELLARSCRIPTER&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9&rank_icon=github" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STELLARSCRIPTER&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" height="170" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=STELLARSCRIPTER&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=58A6FF" width="75%" />
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://contribkit.app/user/STELLARSCRIPTER.svg" width="100%" alt="GitHub contribution calendar" />
+
+</div>
+
+---
+
+## Education
 
 **M.Sc. Mathematics**  
 Government Arts College, Ooty  
 CGPA: 7.697
 
 **B.Sc. Mathematics**  
-Minor: Statistics & Computer Applications  
+Minor in Statistics & Computer Applications  
 CGPA: 7.4
 
 ---
 
-## 💼 Professional Experience
+## Mathematical Problem Solving
 
-**CRM Executive — Frost & Sullivan**
+I also spend time solving mathematical and programming problems through Project Euler. It helps me practise mathematical reasoning, algorithms, and computational thinking.
 
-- Work with enterprise CRM data, lead qualification, data validation, and analytics.
-- Develop dashboards and reporting solutions using SQL and Power BI.
-- Build data workflows and automation solutions.
-- Support data-driven business and operational decisions.
+[Visit my Project Euler profile →](https://projecteuler.net/)
 
 ---
 
-## 🧮 Mathematical Problem Solving
+<div align="center">
 
-I use Project Euler to strengthen mathematical reasoning, algorithmic thinking, and computational problem-solving.
+### Get in Touch
 
-- Mathematical problem-solving
-- Algorithms and optimization
-- Python and C++ programming
-- Computational mathematics
+[Portfolio](https://iamsanjay.netlify.app) · [GitHub](https://github.com/STELLARSCRIPTER) · [Email](mailto:sanjaykaushik535@gmail.com)
 
-[![Project Euler](https://img.shields.io/badge/Project%20Euler-Problem%20Solving-000000?style=flat-square&logo=projecteuler&logoColor=white)](https://projecteuler.net/)
+*Thanks for visiting my profile.*
 
----
-
-## 🌐 Connect
-
-- **Portfolio:** https://iamsanjay.netlify.app
-- **GitHub:** https://github.com/STELLARSCRIPTER
-- **Email:** [sanjaykaushik535@gmail.com](mailto:sanjaykaushik535@gmail.com)
-
----
-
-*Exploring the intersection of mathematics, computation, and finance.*
+</div>
