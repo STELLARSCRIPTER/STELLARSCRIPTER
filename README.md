@@ -10,11 +10,23 @@ Currently working as a CRM Executive at Frost & Sullivan, where I work with ente
 
 ---
 
+## 🎯 Areas of Interest
+
+- Quantitative Finance & Financial Modelling
+- Financial Markets & Quantitative Research
+- Credit Risk & Portfolio Risk Analytics
+- Statistical Analysis & Time-Series Modelling
+- Investment & Portfolio Analytics
+- Machine Learning for Financial Applications
+- Mathematical and Computational Problem Solving
+
+---
+
 ## 🛠️ Technical Skills
 
 **Programming Languages**
 
-Python · SQL · C++ 
+Python · SQL · C++
 
 **Data Engineering & Analytics**
 
@@ -22,7 +34,7 @@ PySpark · Microsoft Fabric · Power BI · Pandas · Power Query
 
 **Quantitative & Statistical Methods**
 
-Statistical Modelling · Time-Series Analysis · Survival Analysis · Monte Carlo Simulation · Machine Learning
+Statistical Modelling · Time-Series Analysis · Survival Analysis · Monte Carlo Simulation · Volatility Modelling · Machine Learning
 
 **Tools & Platforms**
 
@@ -30,9 +42,25 @@ Git · GitHub · Jupyter Notebook · VS Code · PostgreSQL
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Selected Quantitative & Financial Projects
 
-### 1. LendingClub — Credit Risk Analytics
+### 1. MARKETLAB — Financial Time-Series Research
+
+A quantitative research project focused on analysing financial market behaviour, return distributions, and volatility dynamics across major ETFs.
+
+- Analysed SPY, QQQ, IWM, TLT, and GLD.
+- Applied Jarque–Bera tests to examine return distributions.
+- Used Ljung–Box and ARCH LM tests to investigate serial correlation and volatility clustering.
+- Implemented EWMA and GARCH volatility modelling.
+- Conducted out-of-sample evaluation of volatility models.
+
+**Technologies:** Python · Pandas · NumPy · Statistical Testing · Time-Series Modelling · GARCH
+
+[Explore Repository](https://github.com/STELLARSCRIPTER/MARKETLAB)
+
+---
+
+### 2. LendingClub — Credit Risk Analytics
 
 A credit risk analytics project built using approximately 2.2 million LendingClub loan records.
 
@@ -45,15 +73,17 @@ A credit risk analytics project built using approximately 2.2 million LendingClu
 
 [Explore Repository](https://github.com/STELLARSCRIPTER/fabric-credit-risk-lending-club)
 
-### 2. NEXUS — Institutional Analytics
+---
+
+### 3. NEXUS — Institutional & Portfolio Analytics
 
 An institutional analytics platform built around 1.5 million synthetic financial and private-equity records.
 
 - Designed a Bronze–Silver–Gold data architecture.
-- Implemented entity resolution and duplicate detection.
+- Implemented entity resolution and duplicate detection, identifying approximately 2,300 duplicate records.
 - Developed predictive modelling for 90-day inactivity.
 - Applied survival analysis and network analytics.
-- Implemented Monte Carlo Value-at-Risk simulations.
+- Implemented Monte Carlo Value-at-Risk simulations using 10,000 iterations.
 
 **Technologies:** Python · SQL · PySpark · XGBoost · NetworkX · Streamlit
 
@@ -64,10 +94,12 @@ An institutional analytics platform built around 1.5 million synthetic financial
 ## 🎓 Education
 
 **M.Sc. Mathematics**  
-Government Arts College, Ooty
+Government Arts College, Ooty  
+CGPA: 7.697
 
 **B.Sc. Mathematics**  
-Minor: Statistics & Computer Applications
+Minor: Statistics & Computer Applications  
+CGPA: 7.4
 
 ---
 
@@ -103,4 +135,4 @@ I use Project Euler to strengthen mathematical reasoning, algorithmic thinking, 
 
 ---
 
-*Expl
+*Exploring the intersection of mathematics, computation, and finance.*
